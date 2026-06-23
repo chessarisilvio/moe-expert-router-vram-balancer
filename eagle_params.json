@@ -1,0 +1,10 @@
+{
+    "state": "NORMAL",
+    "timestamp": 1780242001,
+    "params": {
+        "num_draft": 13,
+        "acceptance_threshold": 0.700000,
+        "draft_min_tokens": 3,
+        "max_tokens": 256
+    }
+}
